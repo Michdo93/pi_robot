@@ -1,0 +1,4 @@
+<launch>
+  <include file="$(find pi_robot_pkg)/launch/main.launch"/>
+  <include file="$(find pi_robot_pkg)/launch/pi_robot_control.launch" />
+</launch>
