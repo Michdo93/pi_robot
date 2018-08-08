@@ -24,6 +24,4 @@
         <arg name="robot_name" value="pi_robot" />
     </include>
     
-    <include file="$(find pi_robot_pkg)/launch/pi_robot_control.launch" />
-    
 </launch>
